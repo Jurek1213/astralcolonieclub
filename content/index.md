@@ -1,5 +1,5 @@
 ---
-title: Bienvenue sur Astral Colonie Club
+title:
 ---
 
 # Bienvenue sur Astral Colonie Club
