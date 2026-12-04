@@ -1,5 +1,5 @@
 ---
-title: Welcome to Quartz
+title: Bienvenue sur Astral Colonie Club
 ---
 
 # Bienvenue sur Astral Colonie Club
