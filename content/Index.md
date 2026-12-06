@@ -1,9 +1,13 @@
 ---
 title: Astral Colonie Club
+cssclasses:
+  - hide-title
 ---
 
-## Bienvenue sur Astral Colonie Club <img src="/images/logo-astral.png" style="height: 48px; width: auto; display: inline-block; vertical-align: middle; margin: 0 0 0 12px; border-radius: 8px;" />
-
+<h1 style="display: flex; align-items: center; gap: 14px; margin-top: 0;">
+  <span>Bienvenue sur Astral Colonie Club</span>
+  <img src="/images/logo-astral.png" style="height: 54px; width: auto; margin: 0; border-radius: 50%;" />
+</h1>
 
 ![[banniere-astral.jpg]]
 
