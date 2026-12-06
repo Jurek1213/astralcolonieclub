@@ -1,6 +1,7 @@
 ---
 title: Bienvenue sur Astral Colonie Club
 ---
+![[logo-astral.png|120]] ### Astral Colonie Club
 
 ![[banniere-astral.jpg]]
 
