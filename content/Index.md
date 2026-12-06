@@ -5,7 +5,10 @@ title: Bienvenue sur Astral Colonie Club
 
 
 
-**La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
+**
+![[banniere-astral
+
+La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
 
 Explorer la conscience au-delà des limites physiques n'a jamais été aussi documenté. Que vous soyez un curieux à la recherche d'une première expérience ou un pratiquant expérimenté souhaitant approfondir ses connaissances, vous êtes au bon endroit.
 
