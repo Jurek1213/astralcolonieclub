@@ -2,11 +2,7 @@
 title: Bienvenue sur Astral Colonie Club
 ---
 
-![[banniere-astral.jpg.jpg]]
-
-La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
-
-La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
+![[banniere-astral.jpg]]
 
 **La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
 
