@@ -4,10 +4,12 @@ cssclasses:
   - hide-title
 ---
 
-<h1 style="display: flex; align-items: center; gap: 14px; margin-top: 0;">
-  <span>Bienvenue sur Astral Colonie Club</span>
+<h1 style="display: flex; align-items: center; gap: 14px; margin-top: 0; margin-bottom: 12px;">
+  <span>Astral Colonie Club</span>
   <img src="/images/logo-astral.png" style="height: 54px; width: auto; margin: 0; border-radius: 50%;" />
 </h1>
+
+### Bienvenue Amis Explorateurs
 
 ![[banniere-astral.jpg]]
 
