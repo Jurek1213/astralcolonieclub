@@ -4,6 +4,7 @@ title: Astral Colonie Club
 
 ## Bienvenue sur Astral Colonie Club <img src="/images/logo-astral.png" style="height: 48px; width: auto; display: inline-block; vertical-align: middle; margin: 0 0 0 12px; border-radius: 8px;" />
 
+
 ![[banniere-astral.jpg]]
 
 **La bibliothèque de référence francophone et internationale sur la sortie hors du corps.**
