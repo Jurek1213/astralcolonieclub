@@ -3,3 +3,27 @@
 // put your custom CSS here!
 .hide-title .article-title { display: none; }
 .hide-title .article-title, .hide-title .content-meta { display: none; }
+
+/* Page d'accueil : logo dans le titre principal et masquage de la date */
+.home-page h1.article-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.home-page h1.article-title::after {
+  content: "";
+  display: inline-block;
+  width: 54px;
+  height: 54px;
+  background-image: url("/images/logo-astral.png");
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.home-page .content-meta,
+.home-page p.content-meta {
+  display: none !important;
+}
