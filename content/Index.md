@@ -51,4 +51,5 @@ Le domaine des sorties hors du corps souffre souvent d'informations dispersées 
 
 ### 💡 À propos du Club
 **Astral Colonie Club** est un projet indépendant né d'une volonté de centraliser la littérature mondiale sur les sorties hors du corps en un seul endroit clair et gratuit. L'objectif : permettre à chacun de se faire sa propre opinion par l'étude et l'expérimentation personnelle.
+
 **Faire partie du club ?** 👉 **[Clique sur le lien du questionnaire](https://tally.so/forms/rDE5jL/edit)** et à très bientôt pour le début de l'aventure...
